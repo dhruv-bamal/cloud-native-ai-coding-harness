@@ -1,0 +1,26 @@
+{
+  "name": "cloud-native-ai-coding-harness",
+  "version": "0.1.0",
+  "description": "",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dhruv-bamal/cloud-native-ai-coding-harness.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/dhruv-bamal/cloud-native-ai-coding-harness/issues"
+  },
+  "homepage": "https://github.com/dhruv-bamal/cloud-native-ai-coding-harness#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
